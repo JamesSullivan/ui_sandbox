@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinDash - Financial Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <style>
+        :root {
+            --bs-primary: #135bec;
+            --bs-primary-rgb: 19, 91, 236;
+            --bs-body-bg: #101622;
+            --bs-body-color: #e0e0e0;
+            --bs-border-color: #232f48;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .bg-dark {
+            background-color: #111722 !important;
+        }
+
+        .card {
+            background-color: #111722;
+        }
+
+        .form-select, .form-control {
+            background-color: #192233;
+            border-color: #324467;
+            color: #fff;
+        }
+
+        .nav-tabs .nav-link {
+            color: #92a4c9;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: #fff;
+            background-color: #111722;
+            border-bottom-width: 3px;
+            border-bottom-color: var(--bs-primary);
+        }
+    </style>
+</head>
+<body class="text-white">
+    <header class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom">
+        <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <span class="fs-5 fw-bold">FinDash</span>
+            </a>
+            <form class="d-none d-md-flex input-group w-auto my-auto">
+                <span class="input-group-text"><span class="material-symbols-outlined">search</span></span>
+                <input autocomplete="off" type="search" class="form-control" placeholder="Search"/>
+            </form>
+            <div class="d-flex align-items-center ms-auto">
+                <ul class="navbar-nav d-none d-lg-flex flex-row me-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Dashboard</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Screener</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Portfolios</a>
+                    </li>
+                </ul>
+                <button class="btn btn-dark"><span class="material-symbols-outlined">notifications</span></button>
+                <button class="btn btn-dark"><span class="material-symbols-outlined">settings</span></button>
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUstA7wfSifzvYwzf6qOXF8VrLS82fuc_Clv0MHyBQhvcyLwI8-GFtyScboVXNex845KxzyyvrmrBInusVfXRyUgpC3zVUcJ-rBaaY1TyPX-939-si85qTRL7xvbNYSJMqT4dZrHa9pZ_EThG75HxthFl6oiXzSgl6b1Yvy5YTh2pFZisd7IU5jFX1FtwEaqF08oRt8Vg645jRifVwGGcfNZJxC7PFtsmzpQHnL3qQ8RGDtfVbdd8MzDQyr534ZGcWpuEHB9aNXSV4" alt="User profile picture" class="rounded-circle" style="width: 40px; height: 40px;">
+            </div>
+        </div>
+    </header>
+    <main class="container-fluid py-4">
+        <div class="mb-4">
+            <h1 class="display-4 fw-bold">Company Financials</h1>
+        </div>
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="card bg-dark border-secondary">
+                    <div class="card-body">
+                        <div class="mb-4">
+                            <label for="company-select" class="form-label">Select Company</label>
+                            <select class="form-select" id="company-select">
+                                <option selected>Apple Inc. (AAPL)</option>
+                                <option>Microsoft Corp. (MSFT)</option>
+                                <option>Alphabet Inc. (GOOGL)</option>
+                                <option>Amazon.com, Inc. (AMZN)</option>
+                            </select>
+                        </div>
+                        <ul class="nav nav-tabs nav-fill">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Balance Sheet</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Cash Flow</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Income</a>
+                            </li>
+                        </ul>
+                        <div class="list-group list-group-flush mt-4">
+                            <a href="#" class="list-group-item list-group-item-action active">Total Assets</a>
+                            <a href="#" class="list-group-item list-group-item-action">Total Liabilities</a>
+                            <a href="#" class="list-group-item list-group-item-action">Shareholders' Equity</a>
+                            <a href="#" class="list-group-item list-group-item-action">Current Assets</a>
+                            <a href="#" class="list-group-item list-group-item-action">Current Liabilities</a>
+                            <a href="#" class="list-group-item list-group-item-action">Long-Term Debt</a>
+                            <a href="#" class="list-group-item list-group-item-action">Retained Earnings</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-9">
+                <div class="card bg-dark border-secondary">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div>
+                                <h3 class="card-title mb-0">Apple Inc. - Annual Total Assets</h3>
+                                <small class="text-muted">USD (in Billions)</small>
+                            </div>
+                            <div class="btn-group" role="group" aria-label="Time range">
+                                <button type="button" class="btn btn-outline-primary">1Y</button>
+                                <button type="button" class="btn btn-primary">5Y</button>
+                                <button type="button" class="btn btn-outline-primary">Max</button>
+                            </div>
+                        </div>
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBsj4sP9sTrokaKpZvtaDZv-jHLtNKaY-mk8A_Bdr3nI6swLwlknLCMRAyNSjooL7BzmaSu87JGqV-Htg8kqF1_H8AqC24mQbnwu28-zPVSWyJeZ8WVAsBPC04QpGF8NI7mFBqZUSF61qyWCpk7vY4K-waIQ4P5fbPuFhYjfzDqgnJOLgyKBOcLrzU3UWDT1CVVMcURwauVU8fKFzOpsB4tF4FL9zgfgDaPpCxMNs9ezA0iA4aENNuXbSRZdTNChb6_h_QIXbjy5yf" class="img-fluid" alt="A bar chart showing Apple Inc.'s annual total assets from 2019 to 2023.">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
